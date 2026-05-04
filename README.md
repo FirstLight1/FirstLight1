@@ -18,6 +18,6 @@ JavaScript · Node.js · Express · Python · Flask · HTML · CSS · Chrome Ext
 
 #### Find me
 
-- Portfolio — [kamenlukas.github.io](https://kamenlukas.github.io)
+- Portfolio — [lukaskamen.dev](https://lukaskamen.dev/)
 - Email — kamen.lukas1990@gmail.com
 - X / Twitter — [@kamen_lukas](https://x.com/kamen_lukas)
